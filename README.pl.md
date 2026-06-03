@@ -1,36 +1,37 @@
 # Najlepsze Moduły PrestaShop ⭐
 
-Starannie wyselekcjonowana lista najlepszych modułów PrestaShop 
+Starannie wyselekcjonowana lista najlepszych modułów PrestaShop
 dla właścicieli sklepów i developerów.
 
-> Prowadzone przez [AddonsHub](https://addonshub.eu) – katalog 
+> Prowadzone przez [AddonsHub](https://addonshub.eu) – katalog
 modułów PrestaShop tworzony przez społeczność.
 
 ## 📦 Kategorie
 
 ### SEO
-- [SEO Expert](https://addonshub.eu) – Pełna kontrola SEO dla PrestaShop
-- [Google Rich Snippets](https://addonshub.eu) – Dane strukturalne Schema.org
+- [PrestaShop Canonical URLs](https://addonshub.eu/pl/moduly/prestashop-canonical-urls-linki-kanoniczne-i-duplikacji-tresci/) – Eliminacja duplikacji treści i automatyczne linki kanoniczne
+- [PrestaShop SEO Blog PRO](https://addonshub.eu/pl/moduly/prestashop-seo-blog-pro-tworz-tresci-ktore-sprzedaja/) – Dane strukturalne Schema.org, blog SEO zintegrowany z katalogiem produktów
 
 ### Płatności
-- [PayU](https://addonshub.eu) – Popularna polska bramka płatności
-- [Przelewy24](https://addonshub.eu) – Wiodący polski operator płatności
-- [BLIK](https://addonshub.eu) – Szybkie płatności mobilne
+- [PayU](https://addonshub.eu/pl/moduly/payu-platnosci-online/) – Popularna polska bramka płatności z BLIK, kartami i PayU Raty
+- [Przelewy24](https://addonshub.eu/pl/moduly/przelewy24-platnosci-online/) – Wiodący polski operator płatności, obsługuje PS 1.5–9.x
+- [Autopay](https://addonshub.eu/pl/moduly/autopay-platnosci-online/) – Szybkie płatności mobilne: BLIK, Google Pay i Apple Pay
+- [Tpay](https://addonshub.eu/pl/moduly/tpay-platnosci-online/) – Szybkie i bezpieczne płatności online dla PrestaShop
 
 ### Marketing
-- [Program Lojalnościowy](https://addonshub.eu) – System nagród dla klientów
-- [Porzucony Koszyk](https://addonshub.eu) – Odzyskiwanie utraconych sprzedaży
-- [Newsletter](https://addonshub.eu) – Integracja z systemami mailingowymi
+- [Program Lojalnościowy](https://addonshub.eu/pl/moduly/program-lojalnosciowy-prestashop-nagrody-za-aktywnosc-i-zakupy/) – Profesjonalny system nagród za zakupy i aktywność klientów
+- [Upsell & Cross-sell](https://addonshub.eu/pl/moduly/kreator-promocji-upsell-cross-sell/) – Odzyskiwanie utraconych sprzedaży i zwiększanie wartości koszyka
+- [SMSAPI](https://addonshub.eu/pl/moduly/smsapi-powiadomienia-i-marketing-sms/) – Powiadomienia SMS i marketing mobilny dla PrestaShop
 
 ### Wysyłka
-- [InPost Paczkomaty](https://addonshub.eu) – Integracja z siecią paczkomatów
-- [DPD Kurier](https://addonshub.eu) – Integracja z kurierem DPD
-- [DHL](https://addonshub.eu) – Integracja z DHL
+- [InPost Paczkomaty + Kurier](https://addonshub.eu/pl/moduly/inpost-paczkomaty-kurier/) – Integracja z siecią paczkomatów, generowanie etykiet w czasie rzeczywistym
+- [DPD Kurier + Punkty Pickup](https://addonshub.eu/pl/moduly/dpd-kurier-punkty-pickup/) – Integracja z kurierem DPD dla przesyłek krajowych i zagranicznych
+- [GlobKurier](https://addonshub.eu/pl/moduly/globkurier-wysylka-wielu-kurierow/) – Wysyłka z wielu kurierów (DHL, UPS, FedEx i inne) z jednego panelu
 
 ### Integracje
-- [Allegro](https://addonshub.eu) – Sprzedaż na Allegro z PrestaShop
-- [Google Shopping](https://addonshub.eu) – Eksport produktów do Google
-- [Ceneo](https://addonshub.eu) – Eksport do porównywarki Ceneo
+- [Feeder – eksport XML](https://addonshub.eu/pl/moduly/prestashop-feeder-eksport-xml-dla-google-merchant-center-facebook-chatgpt-tiktok-i-innych/) – Eksport produktów do Google Merchant Center, Facebook, Ceneo, Allegro i innych
+- [PrestaShop Google Integrator](https://addonshub.eu/pl/moduly/prestashop-google-integrator-ga4-tag-manager-ads-remarketing/) – GA4, Google Tag Manager, Ads i remarketing w jednym module
+- [User.com](https://addonshub.eu/pl/moduly/user-com-integracja-dla-prestashop/) – Integracja z platformą marketing automation i CRM
 
 ## 🤝 Współtworzenie
 
