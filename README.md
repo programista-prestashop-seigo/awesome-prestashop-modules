@@ -13,6 +13,7 @@ A curated list of the best PrestaShop modules for store owners and developers.
 ### Payments
 - [PayU](https://addonshub.eu/en/modules/payu-platnosci-online) – Popular Polish payment gateway with BLIK, cards and PayU Installments
 - [Przelewy24](https://addonshub.eu/en/modules/przelewy24-platnosci-online) – Leading PL payment provider, supports PS 1.5–9.x with BLIK
+- [Stapleport Collect](https://github.com/ZWJKFLC/prestashop-stapleport) – Crypto checkout for signed-in, single-package USD orders with a testnet mode (PS 8.2.9 and 9.x)
 
 ### Marketing
 - [Loyalty Program](https://addonshub.eu/en/modules/program-lojalnosciowy-prestashop-nagrody-za-aktywnosc-i-zakupy) – Professional loyalty points system: rewards for purchases and activity
