@@ -17,6 +17,7 @@ A curated list of the best PrestaShop modules for store owners and developers.
 ### Marketing
 - [Loyalty Program](https://addonshub.eu/en/modules/program-lojalnosciowy-prestashop-nagrody-za-aktywnosc-i-zakupy) – Professional loyalty points system: rewards for purchases and activity
 - [Upsell & Cross-sell Promotions](https://addonshub.eu/en/modules/kreator-promocji-upsell-cross-sell) – Recover lost sales and increase basket value with smart promotions
+- [Plandalf](https://github.com/plandalf/plandalf-prestashop) – Buy buttons, checkouts on the page and deadline timers for PrestaShop 8.2 and 9 (needs a Plandalf account)
 
 ### Shipping
 - [InPost Paczkomaty + Courier](https://addonshub.eu/en/modules/inpost-paczkomaty-kurier) – Polish parcel lockers integration with label generation and real-time tracking
